@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Matias Berger",
-    "label": "Lead Engineer and Full Stack Developer with 6+ years of experience.",
+    "label": "Technical Lead and Full Stack Developer with 6+ years of experience.",
     "image": "/me.jpeg",
     "email": "berger.matias7@gmail.com",
     "phone": "+54 91167103331",
     "url": "/",
-    "summary": "Software engineer by profession, Industrial Engineer by training. I've spent the last 6+ years building products across several companies and startups. I'm naturally curious about how businesses work, so I've always been involved in product decisions, development, and finding ways to make things run better. I've been particularly fascinated by the recent advances in AI. What started as personal experimentation with coding agents and automation eventually became a big part of my work, leading my team through a complete change in how we build, review, and ship software.",
+    "summary": "Software engineer by profession, Industrial Engineer by training. I've spent the last 6+ years building products across several companies and startups. I'm naturally curious about how businesses work, so I've always been involved in product decisions, development, and finding ways to make things run better. Working in startups has also given me the opportunity to lead teams, build entire platforms from scratch, and rethink how we work as engineers. I've been particularly fascinated by the recent advances in AI. What started as personal experimentation with coding agents and automation eventually became a big part of my work, leading my team through a complete change in how we build, review, and ship software.",
     "location": {
       "address": "",
       "postalCode": "1431",
@@ -30,7 +30,7 @@
   "work": [
     {
       "name": "RED Atlas",
-      "position": "Lead Engineer / Senior Full Stack Developer",
+      "position": "Technical Lead / Head of Engineering",
       "startDate": "2026-01-01",
       "endDate": null,
       "url": "https://atlas.red",

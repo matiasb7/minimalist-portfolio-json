@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Matias Berger",
-    "label": "Lead Engineer y Full Stack Developer con más de 6 años de experiencia.",
+    "label": "Technical Lead y Full Stack Developer con más de 6 años de experiencia.",
     "image": "/me.jpeg",
     "email": "berger.matias7@gmail.com",
     "phone": "+54 91167103331",
     "url": "/",
-    "summary": "Ingeniero de software de profesión e Ingeniero Industrial de formación. Llevo más de 6 años construyendo productos en distintas empresas y startups. Me interesa entender cómo funcionan los negocios, por eso siempre estuve involucrado en las decisiones de producto, el desarrollo y en encontrar formas de que las cosas funcionen mejor. Me fascinan especialmente los avances recientes en IA. Lo que empezó como experimentación personal con agentes de código y automatización terminó siendo una gran parte de mi trabajo, liderando a mi equipo en un cambio completo en cómo construimos, revisamos y publicamos software.",
+    "summary": "Ingeniero de software de profesión e Ingeniero Industrial de formación. Llevo más de 6 años construyendo productos en distintas empresas y startups. Me interesa entender cómo funcionan los negocios, por eso siempre estuve involucrado en las decisiones de producto, el desarrollo y en encontrar formas de que las cosas funcionen mejor. Trabajar en startups también me dio la oportunidad de liderar equipos, construir plataformas enteras desde cero y repensar cómo trabajamos como ingenieros. Me fascinan especialmente los avances recientes en IA. Lo que empezó como experimentación personal con agentes de código y automatización terminó siendo una gran parte de mi trabajo, liderando a mi equipo en un cambio completo en cómo construimos, revisamos y publicamos software.",
     "location": {
       "address": "",
       "postalCode": "1431",
@@ -30,7 +30,7 @@
   "work": [
     {
       "name": "RED Atlas",
-      "position": "Lead Engineer / Senior Full Stack Developer",
+      "position": "Technical Lead / Head of Engineering",
       "startDate": "2026-01-01",
       "endDate": null,
       "url": "https://atlas.red",
