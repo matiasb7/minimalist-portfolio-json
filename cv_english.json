@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Matias Berger",
-    "label": "Full Stack Developer with more than 5 years of experience.",
+    "label": "Lead Engineer and Full Stack Developer with 6+ years of experience.",
     "image": "/me.jpeg",
     "email": "berger.matias7@gmail.com",
     "phone": "+54 91167103331",
-    "url": "https://midu.dev",
-    "summary": "With more than five years of experience in web application development, I am an Industrial Engineer who has found his passion in technology. My academic career provided me with a solid analytical and teamwork foundation, which I have complemented with self-taught learning in the field of web development. Currently, I serve as a Senior Full Stack Developer, where I combine my technical and social skills to effectively contribute to the projects I participate in.",
+    "url": "/",
+    "summary": "Software engineer by profession, Industrial Engineer by training. I've spent the last 6+ years building products across several companies and startups. I'm naturally curious about how businesses work, so I've always been involved in product decisions, development, and finding ways to make things run better.",
     "location": {
       "address": "",
       "postalCode": "1431",
@@ -29,15 +29,27 @@
   },
   "work": [
     {
+      "name": "RED Atlas",
+      "position": "Lead Engineer / Senior Full Stack Developer",
+      "startDate": "2026-01-01",
+      "endDate": null,
+      "url": "https://atlas.red",
+      "summary": "Leading engineering at RED Atlas, a real estate data platform for Puerto Rico, Colombia and the US Virgin Islands, hands-on across backend, frontend, data and infra. Replaced the legacy platform and rebuilt the data stack, improving API response times, search performance and data accuracy across millions of parcels, listings and sales. Migrated 200+ crawlers and extractors and 28 data pipelines from VMs to GKE with Terraform (main pipeline from 12h to 4h). Moved the team to agentic development with agent-ready repos, guardrails and internal skill packs (~350% more merged changes). Built the public API and MCP server that turn our data into a self-serve product for customers and AI integrations.",
+      "highlights": [
+        "Rebuilt the platform and data stack",
+        "200+ crawlers and 28 pipelines moved to GKE (12h to 4h)",
+        "Agentic development workflows (~350% more merged changes)",
+        "Public API and MCP server"
+      ]
+    },
+    {
       "name": "Rockstar Coders",
-      "position": "Senior Full Stack Developer",
+      "position": "Senior Full Stack Development Lead",
       "startDate": "2023-12-01",
       "url": "https://www.linkedin.com/company/rockstar-coders/posts/?feedView=all",
-      "endDate": null,
-      "summary": "Leading development of web applications and implementing scalable solutions using TypeScript, Python, Node, Docker, and AWS. Mentoring junior developers and conducting code reviews to ensure best practices. Architecting database solutions and optimizing application performance.",
-      "highlights": [
-        "Started the company"
-      ]
+      "endDate": "2026-01-01",
+      "summary": "Directed the architecture and development of custom web applications with React and Next.js, FastAPI backends and Docker. Oversaw deployment and management on AWS (EC2, Lambda, RDS) with a focus on availability, security and cost-efficient scaling. Led full-cycle delivery of bespoke sites and microservices, from prototype to production, for both small products and enterprise projects.",
+      "highlights": []
     },
     {
       "name": "Rockstar Coders",
@@ -45,50 +57,54 @@
       "startDate": "2021-12-01",
       "endDate": "2023-12-01",
       "url": "https://www.linkedin.com/company/rockstar-coders/posts/?feedView=all",
-      "summary": "Developed and maintained web applications for various clients using PHP, Python, WordPress, and React. Collaborated with cross-functional teams to deliver high-quality solutions within deadlines. Implemented RESTful APIs and integrated third-party services.",
-      "highlights": [
-        "Started the company"
-      ]
+      "summary": "Built custom WordPress plugins and sites focused on scalability, SEO and user experience, including projects with top US universities. Managed WordPress infrastructure on DigitalOcean: server configuration, security and performance.",
+      "highlights": []
     },
     {
       "name": "Bosch",
       "position": "E-commerce Analyst",
-      "url": "https://twitch.tv/midudev",
-      "startDate": "2021-05-01",
+      "url": "https://www.bosch.com.ar/",
+      "startDate": "2021-01-01",
       "endDate": "2021-12-01",
-      "summary": "Responsible for supporting the E-commerce area through various analyses and reports made in tools such as Power BI.",
-      "highlights": [
-        "Started the company"
-      ]
+      "summary": "Supported the E-commerce area with analyses and reports built in tools such as Power BI.",
+      "highlights": []
     }
   ],
-  "education": [{
-    "institution": "University of Buenos Aires",
-    "url": "https://www.fi.uba.ar/",
-    "area": "Industrial Engineering",
-    "studyType": "Bachelor",
-    "startDate": "2017-01-01",
-    "endDate": "2024-01-01"
-  }],
-  "awards": [{
-    "title": "Award",
-    "date": "2014-11-01",
-    "awarder": "Company",
-    "summary": "There is no spoon."
-  }],
-  "certificates": [{
-    "name": "Certificate",
-    "date": "2021-11-07",
-    "issuer": "Company",
-    "url": "https://certificate.com"
-  }],
-  "publications": [{
-    "name": "Publication",
-    "publisher": "Company",
-    "releaseDate": "2014-10-01",
-    "url": "https://publication.com",
-    "summary": "Description…"
-  }],
+  "education": [
+    {
+      "institution": "University of Buenos Aires",
+      "url": "https://www.fi.uba.ar/",
+      "area": "Industrial Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2017-01-01",
+      "endDate": "2024-01-01"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate",
+      "date": "2021-11-07",
+      "issuer": "Company",
+      "url": "https://certificate.com"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }
+  ],
   "skills": [
     {
       "name": "Javascript",
@@ -161,6 +177,26 @@
     {
       "name": "FastAPI",
       "level": "Advanced"
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Advanced"
+    },
+    {
+      "name": "Docker",
+      "level": "Advanced"
+    },
+    {
+      "name": "Google Cloud (GKE)",
+      "level": "Advanced"
+    },
+    {
+      "name": "Kubernetes",
+      "level": "Advanced"
+    },
+    {
+      "name": "Terraform",
+      "level": "Advanced"
     }
   ],
   "languages": [
@@ -173,13 +209,15 @@
       "fluency": "Advanced"
     }
   ],
-  "interests": [{
-    "name": "Wildlife",
-    "keywords": [
-      "Ferrets",
-      "Unicorns"
-    ]
-  }],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }
+  ],
   "projects": [
     {
       "name": "Libreta",
@@ -193,7 +231,7 @@
       "url": "https://libreta.live/"
     },
     {
-      "name":"Metrika Flow (in progress)",
+      "name": "Metrika Flow (in progress)",
       "isActive": true,
       "description": "Metrika Flow is a platform to track hours with the goal of being able to analyze productivity, efficiency and costs of projects.",
       "highlights": [
@@ -230,7 +268,10 @@
       "isActive": true,
       "description": "Role deduction game",
       "highlights": [
-        "Vite", "React", "Tailwind", "TypeScript"
+        "Vite",
+        "React",
+        "Tailwind",
+        "TypeScript"
       ],
       "url": "https://www.impostor-juego.online/"
     },
@@ -248,8 +289,7 @@
       "name": "Autocomplete Package",
       "isActive": true,
       "description": "Npm package for an autocomplete component in react.",
-      "highlights": [
-      ],
+      "highlights": [],
       "url": "https://www.npmjs.com/package/autocomplete-react-minimalist",
       "github": "https://github.com/matiasb7/autocomplate-package"
     },

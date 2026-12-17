@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Matias Berger",
-    "label": "Full Stack Developer con más de 5 años de experiencia.",
+    "label": "Lead Engineer y Full Stack Developer con más de 6 años de experiencia.",
     "image": "/me.jpeg",
     "email": "berger.matias7@gmail.com",
     "phone": "+54 91167103331",
     "url": "/",
-    "summary": "Con más de cinco años de experiencia en el desarrollo de aplicaciones web, soy un Ingeniero Industrial que ha encontrado su pasión en la tecnología. Mi carrera académica me proporcionó una sólida base analítica y de trabajo en equipo, que he complementado con aprendizaje autodidacta en el ámbito del desarrollo web. Actualmente, me desempeño como Desarrollador Full Stack Senior, donde combino mis habilidades técnicas y sociales para contribuir eficazmente a los proyectos en los que participo.",
+    "summary": "Ingeniero de software de profesión e Ingeniero Industrial de formación. Llevo más de 6 años construyendo productos en distintas empresas y startups. Me interesa entender cómo funcionan los negocios, por eso siempre estuve involucrado en las decisiones de producto, el desarrollo y en encontrar formas de que las cosas funcionen mejor.",
     "location": {
       "address": "",
       "postalCode": "1431",
@@ -29,15 +29,27 @@
   },
   "work": [
     {
+      "name": "RED Atlas",
+      "position": "Lead Engineer / Senior Full Stack Developer",
+      "startDate": "2026-01-01",
+      "endDate": null,
+      "url": "https://atlas.red",
+      "summary": "Lidero el equipo de ingeniería de RED Atlas, una plataforma de datos inmobiliarios para Puerto Rico, Colombia y las Islas Vírgenes de EE. UU., trabajando en backend, frontend, datos e infraestructura. Reemplacé la plataforma legacy y reconstruí el stack de datos, mejorando los tiempos de respuesta de la API, la búsqueda y la precisión de los datos sobre millones de parcelas, publicaciones y ventas. Migré más de 200 crawlers y extractores y 28 pipelines de datos de VMs a GKE con Terraform (pipeline principal de 12 h a 4 h). Llevé al equipo a un desarrollo con agentes de IA, con repos preparados para agentes, controles automáticos y skill packs internos (~350% más cambios mergeados). Construí la API pública y el servidor MCP que convierten los datos en un producto self-serve para clientes e integraciones con IA.",
+      "highlights": [
+        "Reconstrucción de la plataforma y del stack de datos",
+        "200+ crawlers y 28 pipelines migrados a GKE (12 h a 4 h)",
+        "Desarrollo con agentes de IA (~350% más cambios mergeados)",
+        "API pública y servidor MCP"
+      ]
+    },
+    {
       "name": "Rockstar Coders",
-      "position": "Full Stack Sr Developer",
+      "position": "Senior Full Stack Development Lead",
       "startDate": "2023-12-01",
       "url": "https://www.linkedin.com/company/rockstar-coders/posts/?feedView=all",
-      "endDate": null,
-      "summary": "Liderando el desarrollo de aplicaciones web e implementando soluciones escalables usando TypeScript, Python, Docker y AWS. Mentoreando desarrolladores junior y realizando code reviews para asegurar las mejores prácticas. Diseñando soluciones de base de datos y optimizando el rendimiento de aplicaciones.",
-      "highlights": [
-        "Started the company"
-      ]
+      "endDate": "2026-01-01",
+      "summary": "Dirigí la arquitectura y el desarrollo de aplicaciones web a medida con React y Next.js, backends en FastAPI y Docker. Supervisé el despliegue y la gestión en AWS (EC2, Lambda, RDS), con foco en disponibilidad, seguridad y escalado eficiente en costos. Lideré la entrega completa de sitios y microservicios a medida, desde el prototipo hasta producción, tanto para productos chicos como para proyectos enterprise.",
+      "highlights": []
     },
     {
       "name": "Rockstar Coders",
@@ -45,50 +57,54 @@
       "startDate": "2021-12-01",
       "endDate": "2023-12-01",
       "url": "https://www.linkedin.com/company/rockstar-coders/posts/?feedView=all",
-      "summary": "Desarrollo y mantenimiento de aplicaciones web para diversos clientes utilizando PHP, Python, WordPress y React. Colaboración con equipos multifuncionales para entregar soluciones de alta calidad dentro de los plazos. Implementación de APIs RESTful e integración de servicios de terceros.",
-      "highlights": [
-        "Started the company"
-      ]
+      "summary": "Desarrollé plugins y sitios de WordPress a medida con foco en escalabilidad, SEO y experiencia de usuario, incluyendo proyectos con universidades top de EE. UU. Gestioné la infraestructura de WordPress en DigitalOcean: configuración de servidores, seguridad y rendimiento.",
+      "highlights": []
     },
     {
       "name": "Bosch",
       "position": "E-commerce Analyst",
-      "url": "https://twitch.tv/midudev",
-      "startDate": "2021-05-01",
+      "url": "https://www.bosch.com.ar/",
+      "startDate": "2021-01-01",
       "endDate": "2021-12-01",
-      "summary": "Encargado de dar soporte al area de E-commerce mediante diversos analisis, y reportes realizados en herramientas como Power Bi.",
-      "highlights": [
-        "Started the company"
-      ]
+      "summary": "Encargado de dar soporte al área de E-commerce mediante análisis y reportes realizados en herramientas como Power BI.",
+      "highlights": []
     }
   ],
-  "education": [{
-    "institution": "Universidad de Buenos Aires",
-    "url": "https://www.fi.uba.ar/",
-    "area": "Ingenieria Industrial",
-    "studyType": "Bachelor",
-    "startDate": "2017-01-01",
-    "endDate": "2024-01-01"
-  }],
-  "awards": [{
-    "title": "Award",
-    "date": "2014-11-01",
-    "awarder": "Company",
-    "summary": "There is no spoon."
-  }],
-  "certificates": [{
-    "name": "Certificate",
-    "date": "2021-11-07",
-    "issuer": "Company",
-    "url": "https://certificate.com"
-  }],
-  "publications": [{
-    "name": "Publication",
-    "publisher": "Company",
-    "releaseDate": "2014-10-01",
-    "url": "https://publication.com",
-    "summary": "Description…"
-  }],
+  "education": [
+    {
+      "institution": "Universidad de Buenos Aires",
+      "url": "https://www.fi.uba.ar/",
+      "area": "Ingenieria Industrial",
+      "studyType": "Bachelor",
+      "startDate": "2017-01-01",
+      "endDate": "2024-01-01"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate",
+      "date": "2021-11-07",
+      "issuer": "Company",
+      "url": "https://certificate.com"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }
+  ],
   "skills": [
     {
       "name": "Javascript",
@@ -161,6 +177,26 @@
     {
       "name": "FastAPI",
       "level": "Avanzado"
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Advanced"
+    },
+    {
+      "name": "Docker",
+      "level": "Advanced"
+    },
+    {
+      "name": "Google Cloud (GKE)",
+      "level": "Advanced"
+    },
+    {
+      "name": "Kubernetes",
+      "level": "Advanced"
+    },
+    {
+      "name": "Terraform",
+      "level": "Advanced"
     }
   ],
   "languages": [
@@ -173,17 +209,21 @@
       "fluency": "Advanced"
     }
   ],
-  "interests": [{
-    "name": "Wildlife",
-    "keywords": [
-      "Ferrets",
-      "Unicorns"
-    ]
-  }],
-  "references": [{
-    "name": "Jane Doe",
-    "reference": "Reference…"
-  }],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }
+  ],
   "projects": [
     {
       "name": "Libreta",
@@ -197,7 +237,7 @@
       "url": "https://libreta.live/"
     },
     {
-      "name":"Metrika Flow (en progreso)",
+      "name": "Metrika Flow (en progreso)",
       "isActive": true,
       "description": "Metrika Flow es una plataforma para realizar trackeo de horas con el fin de poder analizar productividad, eficiencia y costos de los proyectos.",
       "highlights": [
@@ -234,7 +274,10 @@
       "isActive": true,
       "description": "Juego de deduccion de roles",
       "highlights": [
-        "Vite", "React", "Tailwind", "TypeScript"
+        "Vite",
+        "React",
+        "Tailwind",
+        "TypeScript"
       ],
       "url": "https://www.impostor-juego.online/"
     },
@@ -252,8 +295,7 @@
       "name": "Autocomplete Package",
       "isActive": true,
       "description": "Paquete de npm para un autocomplete component en react.",
-      "highlights": [
-      ],
+      "highlights": [],
       "url": "https://www.npmjs.com/package/autocomplete-react-minimalist",
       "github": "https://github.com/matiasb7/autocomplate-package"
     },
