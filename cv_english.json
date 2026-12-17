@@ -6,7 +6,7 @@
     "email": "berger.matias7@gmail.com",
     "phone": "+54 91167103331",
     "url": "/",
-    "summary": "Software engineer by profession, Industrial Engineer by training. I've spent the last 6+ years building products across several companies and startups. I'm naturally curious about how businesses work, so I've always been involved in product decisions, development, and finding ways to make things run better.",
+    "summary": "Software engineer by profession, Industrial Engineer by training. I've spent the last 6+ years building products across several companies and startups. I'm naturally curious about how businesses work, so I've always been involved in product decisions, development, and finding ways to make things run better. I've been particularly fascinated by the recent advances in AI. What started as personal experimentation with coding agents and automation eventually became a big part of my work, leading my team through a complete change in how we build, review, and ship software.",
     "location": {
       "address": "",
       "postalCode": "1431",
@@ -34,11 +34,12 @@
       "startDate": "2026-01-01",
       "endDate": null,
       "url": "https://atlas.red",
-      "summary": "Leading engineering at RED Atlas, a real estate data platform for Puerto Rico, Colombia and the US Virgin Islands, hands-on across backend, frontend, data and infra. Replaced the legacy platform and rebuilt the data stack, improving API response times, search performance and data accuracy across millions of parcels, listings and sales. Migrated 200+ crawlers and extractors and 28 data pipelines from VMs to GKE with Terraform (main pipeline from 12h to 4h). Moved the team to agentic development with agent-ready repos, guardrails and internal skill packs (~350% more merged changes). Built the public API and MCP server that turn our data into a self-serve product for customers and AI integrations.",
+      "summary": "Leading engineering at RED Atlas, a real estate data platform startup for Puerto Rico, Colombia and the US Virgin Islands, hands-on across backend, frontend, data and infra. Moved the team to agentic workflows with agent-ready repos, guardrails, automated checks, internal skill packs and bots (~350% more merged changes, same quality and review standards). Designed and built a data platform processing millions of property records, with custom DAG orchestration, incremental processing, automated quality checks and data publishing. Redesigned publishing to use incremental updates, cutting database writes by 99.9% in a large parcel refresh (15.5M to 17K). Replaced the legacy platform and rebuilt the data stack, improving API response times, search performance and data accuracy. Migrated 200+ crawlers and extractors and 28 data pipelines from VMs to GKE with Terraform (main pipeline from 12h to 4h). Built the public API and MCP server that turn our data into a self-serve product for customers and AI integrations.",
       "highlights": [
-        "Rebuilt the platform and data stack",
-        "200+ crawlers and 28 pipelines moved to GKE (12h to 4h)",
         "Agentic development workflows (~350% more merged changes)",
+        "Data platform with custom DAG orchestration and incremental processing",
+        "99.9% fewer database writes with incremental publishing (15.5M to 17K)",
+        "200+ crawlers and 28 pipelines moved to GKE (12h to 4h)",
         "Public API and MCP server"
       ]
     },
