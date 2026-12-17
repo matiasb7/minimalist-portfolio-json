@@ -227,6 +227,18 @@
   ],
   "projects": [
     {
+      "name": "RED Atlas",
+      "isActive": true,
+      "description": "Plataforma de datos inmobiliarios para Puerto Rico, Colombia y las Islas Vírgenes de EE. UU.: millones de parcelas, publicaciones y ventas, con API pública y servidor MCP.",
+      "highlights": [
+        "Plataforma de datos",
+        "API pública",
+        "Servidor MCP",
+        "GKE"
+      ],
+      "url": "https://atlas.red/en"
+    },
+    {
       "name": "Libreta",
       "isActive": true,
       "description": "Una app para rastrear gastos con IA",

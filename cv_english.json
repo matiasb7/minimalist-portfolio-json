@@ -221,6 +221,18 @@
   ],
   "projects": [
     {
+      "name": "RED Atlas",
+      "isActive": true,
+      "description": "Real estate data platform for Puerto Rico, Colombia and the US Virgin Islands: millions of parcels, listings and sales, with a public API and MCP server.",
+      "highlights": [
+        "Data platform",
+        "Public API",
+        "MCP server",
+        "GKE"
+      ],
+      "url": "https://atlas.red/en"
+    },
+    {
       "name": "Libreta",
       "isActive": true,
       "description": "An app to track expenses with AI",
