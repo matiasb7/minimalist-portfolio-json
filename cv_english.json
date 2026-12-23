@@ -233,6 +233,17 @@
       "url": "https://atlas.red/en"
     },
     {
+      "name": "Pega el sol",
+      "isActive": true,
+      "description": "Estimates how much direct sunlight a window gets in Buenos Aires throughout the year, accounting for floor level, orientation and shadows from nearby buildings.",
+      "highlights": [
+        "TypeScript",
+        "Three.js",
+        "Web Workers"
+      ],
+      "url": "https://pegaelsol.com/"
+    },
+    {
       "name": "Libreta",
       "isActive": true,
       "description": "An app to track expenses with AI",

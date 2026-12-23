@@ -239,6 +239,17 @@
       "url": "https://atlas.red/en"
     },
     {
+      "name": "Pega el sol",
+      "isActive": true,
+      "description": "Calcula cuántas horas de sol directo recibe una ventana en la Ciudad de Buenos Aires según el piso, la orientación y las sombras de los edificios vecinos.",
+      "highlights": [
+        "TypeScript",
+        "Three.js",
+        "Web Workers"
+      ],
+      "url": "https://pegaelsol.com/"
+    },
+    {
       "name": "Libreta",
       "isActive": true,
       "description": "Una app para rastrear gastos con IA",
