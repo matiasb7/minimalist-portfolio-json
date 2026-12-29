@@ -233,6 +233,17 @@
       "url": "https://atlas.red/en"
     },
     {
+      "name": "Radar de Obras",
+      "isActive": true,
+      "description": "Helps construction suppliers find projects that will soon need their materials and identify whom to contact at each site.",
+      "highlights": [
+        "TypeScript",
+        "Hono",
+        "MapLibre"
+      ],
+      "url": "https://obrasenconstruccion.com/"
+    },
+    {
       "name": "Pega el sol",
       "isActive": true,
       "description": "Estimates how much direct sunlight a window gets in Buenos Aires throughout the year, accounting for floor level, orientation and shadows from nearby buildings.",

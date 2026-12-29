@@ -239,6 +239,17 @@
       "url": "https://atlas.red/en"
     },
     {
+      "name": "Radar de Obras",
+      "isActive": true,
+      "description": "Ayuda a proveedores de la construcción a identificar qué obras están por comprar los materiales que venden y a quién contactar en cada una.",
+      "highlights": [
+        "TypeScript",
+        "Hono",
+        "MapLibre"
+      ],
+      "url": "https://obrasenconstruccion.com/"
+    },
+    {
       "name": "Pega el sol",
       "isActive": true,
       "description": "Calcula cuántas horas de sol directo recibe una ventana en la Ciudad de Buenos Aires según el piso, la orientación y las sombras de los edificios vecinos.",
